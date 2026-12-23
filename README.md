@@ -33,3 +33,13 @@ Project Status
 Development in progress.
 
 Team: cloud architect
+## Application Screenshots
+
+### Dashboard
+![BankInsight Dashboard](dashboard.png)
+
+### Home Page
+![BankInsight Home Page](homepage.png)
+
+### Login Page
+![BankInsight Login](login.png)
