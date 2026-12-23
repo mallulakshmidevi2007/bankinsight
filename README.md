@@ -37,6 +37,29 @@ Team: cloud architect
 
 ### Dashboard
 ![BankInsight Dashboard](dashboard.png)
+Key Features
+User Registration and Login
+Interactive Banking Dashboard
+Customer Information Management
+Transaction Management
+Financial Data Analysis
+Reports and Data Visualization
+User-Friendly Interface
+Project Modules
+User Authentication
+Dashboard Management
+Customer Management
+Transaction Tracking
+Financial Analytics
+Reports Generation
+Project Information
+Project Name: BankInsight
+Platform: Bubble.io
+Project Type: Web Application
+Status: Development Completed / In Progress (update as applicable)
+Live Application
+
+Open BankInsight
 
 ### Home Page
 ![BankInsight Home Page](homepage.png)
