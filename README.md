@@ -24,6 +24,9 @@ Technology Stack
 Project Objective
 
 To develop a user-friendly banking analytics platform that helps users organize banking information, monitor transactions, and understand financial performance through reports and visualizations.
+## Live Demo
+
+[View BankInsight](https://bankinsight-93964.bubbleapps.io/version-test/)
 
 Project Status
 
