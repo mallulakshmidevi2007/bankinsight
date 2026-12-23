@@ -1,4 +1,32 @@
 # bankinsight
-BankInsight is a web-based banking data analytics and reporting system designed to manage, analyze, and visualize banking information efficiently. The application helps users manage customer details, monitor bank transactions, track income and expenses, and generate useful financial reports through an interactive dashboard.
-The system provides secure login and registration, customer management, transaction history, and data visualization using charts and graphs. It allows users to search, filter, and analyze financial data easily.
-The project aims to provide a simple, user-friendly, and secure platform for banking data management and financial analysis. It can be developed using Python Flask for the backend, SQLite for database management, and HTML, CSS, and JavaScript for the frontend. Cloud deployment can be implemented using AWS services such as EC2, DynamoDB, and IAM.
+BankInsight – Banking Data Analytics and Reporting System
+
+Project Overview
+
+BankInsight is a web-based banking data analytics and reporting system developed using Bubble.io. It aims to simplify banking data management by providing an interactive platform to manage customer information, monitor transactions, and analyze financial data.
+
+Features
+
+- User-friendly dashboard
+- Customer information management
+- Banking transaction monitoring
+- Financial data analysis
+- Interactive charts and reports
+- Secure user authentication
+- Responsive web interface
+
+Technology Stack
+
+- Development Platform: Bubble.io
+- Frontend: Bubble.io visual development tools
+- Database: Bubble.io database
+
+Project Objective
+
+To develop a user-friendly banking analytics platform that helps users organize banking information, monitor transactions, and understand financial performance through reports and visualizations.
+
+Project Status
+
+Development in progress.
+
+Team: cloud architect
